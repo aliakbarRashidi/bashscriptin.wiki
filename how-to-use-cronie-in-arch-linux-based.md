@@ -14,6 +14,7 @@
 
 =================================================
 sample script that send-notify on linux using bash script:
-<script src="https://gist.github.com/aliakbarRashidi/0fc9081f4bff15c1671d37ca10c0ec2a.js"></script>
+[sample script.sh](https://gist.github.com/aliakbarRashidi/0fc9081f4bff15c1671d37ca10c0ec2a)
 
 sample crontab -e content:
+[sample cron file.txt](https://gist.github.com/aliakbarRashidi/43867cde670eb474a545f4a4a1d4ab10#file-cron-job-example-txt)
